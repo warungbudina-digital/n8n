@@ -1,0 +1,8 @@
+.env
+n8n-data/
+postgres-data/
+work/input/
+work/temp/
+work/output/
+*.log
+.DS_Store

@@ -1,0 +1,16 @@
+FROM python:3.12-alpine
+
+WORKDIR /app
+
+RUN apk add --no-cache \
+    ffmpeg \
+    python3 \
+    curl \
+    ca-certificates \
+    bash
+
+RUN curl -L https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp \
+    -o /usr/local/bin/yt-dlp \
+ && chmod +x /usr/local/bin/yt-dlp
+
+CMD ["sleep", "infinity"]
